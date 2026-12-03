@@ -10,6 +10,8 @@ permalink: /publications/
 
 ## Journal articles
 
+- **Dietrich L, Ibald T, Asshoff R (in press).** Teaching soil organic matter decomposition: effects of a classroom experiment and tracing-matter support. *Ecosphere*
+
 - **Dietrich L, Fink L, Urhahne D, Kremer K (2026).** What Makes Learning with GenAI Effective? Text Support and Deeper Engagement are Associated with Higher Performance in an Ecology Context. *Journal of Science Education and Technology* DOI: [10.1007/s10956-026-10374-w](https://doi.org/10.1007/s10956-026-10374-w)
 
 - **Kehl L, Willis FM, Dietrich L (2026).** The Brocken tree limit: treeline, summit syndrome or forest advance? *Plant Ecology*, 227, 107. DOI: [10.1007/s11258-026-01677-4](https://doi.org/10.1007/s11258-026-01677-4)
